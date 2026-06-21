@@ -1,0 +1,32 @@
+{
+  "name": "@trove/karton",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./shared": { "types": "./dist/shared/index.d.ts", "import": "./dist/shared/index.js" },
+    "./server": { "types": "./dist/server/index.d.ts", "import": "./dist/server/index.js" },
+    "./client": { "types": "./dist/client/index.d.ts", "import": "./dist/client/index.js" },
+    "./react/client": { "types": "./dist/react/client/index.d.ts", "import": "./dist/react/client/index.js" }
+  },
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "superjson": "^2.2.2",
+    "uuid": "^11.0.4",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.2.14",
+    "@types/uuid": "^10.0.0",
+    "@types/ws": "^8.5.14",
+    "esbuild": "^0.25.9"
+  },
+  "peerDependencies": {
+    "immer": "^10.1.1",
+    "react": "^19.0.0"
+  }
+}

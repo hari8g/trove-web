@@ -1,0 +1,32 @@
+{
+  "name": "@trove/llm-gateway",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsc --project tsconfig.json --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.57.0",
+    "@google/genai": "^1.16.0",
+    "@mistralai/mistralai": "^1.7.5",
+    "@trove/shared-types": "workspace:*",
+    "google-auth-library": "^10.2.1",
+    "ollama": "^0.5.17",
+    "openai": "^5.15.0",
+    "uuid": "^11.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/uuid": "^10.0.0"
+  }
+}

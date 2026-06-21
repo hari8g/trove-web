@@ -1,0 +1,13 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+# Override global minimumReleaseAge so dev installs aren't blocked by
+# packages published in the last 24h (see ERR_PNPM_MINIMUM_RELEASE_AGE_VIOLATION).
+minimumReleaseAge: 0
+allowBuilds:
+  '@google/genai': true
+  # Compiled in postinstall with system Python (Homebrew python breaks gyp-mac-tool).
+  better-sqlite3: false
+  protobufjs: true
+  electron: true
+  node-pty: true

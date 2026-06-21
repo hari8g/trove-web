@@ -1,0 +1,3 @@
+#!/bin/sh
+# Force node-gyp gyp-mac-tool to use system Python (Homebrew 3.12+ breaks pyexpat on macOS 26).
+exec /usr/bin/python3 "$@"

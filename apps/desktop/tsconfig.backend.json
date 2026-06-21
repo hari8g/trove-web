@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "module": "NodeNext",
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "types": ["node"],
+    "moduleResolution": "NodeNext",
+    "exactOptionalPropertyTypes": false,
+    "esModuleInterop": true
+  },
+  "include": ["src/backend/**/*", "src/preload/**/*", "src/shared/**/*"]
+}

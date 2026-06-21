@@ -1,0 +1,26 @@
+{
+  "name": "@trove/agent-core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "import": "./dist/index.js", "types": "./dist/index.d.ts" } },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsc --project tsconfig.json --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@trove/llm-gateway": "workspace:*",
+    "@trove/riaf": "workspace:*",
+    "@trove/shared-types": "workspace:*",
+    "glob": "^11.0.0",
+    "uuid": "^11.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/uuid": "^10.0.0",
+    "vitest": "^3.2.4"
+  }
+}
